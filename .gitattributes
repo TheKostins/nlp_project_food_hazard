@@ -1,0 +1,4 @@
+*.csv -text
+scripts/** -text
+src/food_hazard/baseline.py -text
+old/scripts/** -text

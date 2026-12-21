@@ -1,0 +1,62 @@
+{
+  "dataset": {
+    "train": {
+      "n": 5082,
+      "labels": {
+        "hazard-category": {
+          "unique": 10,
+          "unseen_classes": 0,
+          "unseen_rows": 0
+        },
+        "product-category": {
+          "unique": 22,
+          "unseen_classes": 0,
+          "unseen_rows": 0
+        }
+      }
+    },
+    "valid": {
+      "n": 565,
+      "labels": {
+        "hazard-category": {
+          "unique": 9,
+          "unseen_classes": 0,
+          "unseen_rows": 0
+        },
+        "product-category": {
+          "unique": 18,
+          "unseen_classes": 0,
+          "unseen_rows": 0
+        }
+      },
+      "overlap_rows": 6
+    },
+    "test": {
+      "n": 997,
+      "labels": {
+        "hazard-category": {
+          "unique": 10,
+          "unseen_classes": 0,
+          "unseen_rows": 0
+        },
+        "product-category": {
+          "unique": 20,
+          "unseen_classes": 0,
+          "unseen_rows": 0
+        }
+      },
+      "overlap_rows": 7
+    }
+  },
+  "test": {
+    "st1": {
+      "n": 997,
+      "hazard_correct": 963,
+      "both_correct": 810,
+      "hazard_f1": 0.8430065064677033,
+      "product_f1": 0.8239944724349154,
+      "product_f1_all": 0.8239927226344091,
+      "score": 0.8335004894513094
+    }
+  }
+}

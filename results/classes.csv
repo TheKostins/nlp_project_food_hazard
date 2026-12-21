@@ -1,0 +1,31 @@
+task,field,label,support,tp,fp,fn,f1
+st1,hazard,allergens,365,357,12,8,0.9727520435967303
+st1,hazard,biological,343,338,1,5,0.9912023460410557
+st1,hazard,chemical,52,51,2,1,0.9714285714285714
+st1,hazard,food additives and flavourings,4,4,0,0,1.0
+st1,hazard,foreign bodies,111,111,2,0,0.9910714285714286
+st1,hazard,fraud,75,62,10,13,0.8435374149659864
+st1,hazard,migration,1,0,0,1,0.0
+st1,hazard,organoleptic aspects,10,10,1,0,0.9523809523809523
+st1,hazard,other hazard,26,21,5,5,0.8076923076923077
+st1,hazard,packaging defect,10,9,1,1,0.9
+st1,product_conditional,alcoholic beverages,14,14,1,0,0.9655172413793104
+st1,product_conditional,cereals and bakery products,115,95,16,20,0.8407079646017699
+st1,product_conditional,"cocoa and cocoa preparations, coffee and tea",42,39,8,3,0.8764044943820225
+st1,product_conditional,confectionery,33,23,6,10,0.7419354838709677
+st1,product_conditional,"dietetic foods, food supplements, fortified foods",25,22,13,3,0.7333333333333333
+st1,product_conditional,fats and oils,6,6,0,0,1.0
+st1,product_conditional,food additives and flavourings,4,2,0,2,0.6666666666666666
+st1,product_conditional,fruits and vegetables,101,81,14,20,0.826530612244898
+st1,product_conditional,herbs and spices,20,16,7,4,0.7441860465116279
+st1,product_conditional,honey and royal jelly,2,1,0,1,0.6666666666666666
+st1,product_conditional,ices and desserts,49,46,1,3,0.9583333333333334
+st1,product_conditional,"meat, egg and dairy products",270,242,21,28,0.9080675422138836
+st1,product_conditional,non-alcoholic beverages,19,16,4,3,0.8205128205128205
+st1,product_conditional,"nuts, nut products and seeds",53,48,8,5,0.8807339449541285
+st1,product_conditional,other food product / mixed,12,5,5,7,0.45454545454545453
+st1,product_conditional,pet feed,2,2,0,0,1.0
+st1,product_conditional,prepared dishes and snacks,91,56,37,35,0.6086956521739131
+st1,product_conditional,seafood,58,56,3,2,0.9572649572649573
+st1,product_conditional,"soups, broths, sauces and condiments",46,39,9,7,0.8297872340425532
+st1,product_conditional,sugars and syrups,1,1,0,0,1.0
